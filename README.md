@@ -14,9 +14,11 @@ Steam must already be installed. The updater finds it in the registry, waits for
 
 Existing NSIS/portable installations are retained; the new desktop shortcut opens the updater-managed copy. Both use the same current-user SteamHub profile. The updater never imports another PC's profile or keychain. After this bootstrap update, SteamHub checks for signed app updates on launch and installs a pending update on exit or restart. A separate signed compatibility feed checks matching upstream Steam metadata every six hours and delivers it when Steam closes. Unknown builds still require matching upstream data; incompatible runtime changes require a new app release.
 
-## Latest release — 0.1.6
+## Latest release — 0.1.7
 
-Adds setup checks before launches from SteamHub, recent Steam error details and guided compatibility repair. Missing or unverified setup blocks a launch request; passing checks does not establish ownership or guarantee a successful launch. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.6).
+Adds an independent signed runtime/DLL update channel with verified packages, Steam-closed installation, recovery and rollback. Also includes launch-process evidence, build-change guards, fix undo previews and Lua import auditing. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.7).
+
+Future reviewed runtime packages can be published independently of the app. They still require a matching upstream build and maintainer review; new runtime interfaces can require an app update. Runtime licenses and corresponding upstream sources are retained under compatibility/runtime-sources.
 
 ## Options
 
