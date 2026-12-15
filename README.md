@@ -16,7 +16,7 @@ Existing NSIS/portable installations are retained; the new desktop shortcut open
 
 ## Latest release — 0.1.7
 
-Adds an independent signed runtime/DLL update channel with verified packages, Steam-closed installation, recovery and rollback. Also includes launch-process evidence, build-change guards, fix undo previews and Lua import auditing. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.7).
+Includes a UI overhaul and smaller improvements. Adds an independent signed runtime/DLL update channel with verified packages, Steam-closed installation, recovery and rollback. Also includes launch-process evidence, build-change guards, fix undo previews and Lua import auditing. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.7).
 
 Future reviewed runtime packages can be published independently of the app. They still require a matching upstream build and maintainer review; new runtime interfaces can require an app update. Runtime licenses and corresponding upstream sources are retained under compatibility/runtime-sources.
 

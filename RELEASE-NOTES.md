@@ -1,4 +1,4 @@
-SteamHub 0.1.7 adds independent signed runtime (DLL) updates.
+SteamHub 0.1.7 includes a UI overhaul, smaller improvements and independent signed runtime (DLL) updates.
 
 After this one-time app update, SteamHub can receive reviewed runtime packages without a new full app release. Packages must match the exact Steam build and supported runtime interface. Signatures, hashes, DLL architecture, hook patterns and IPC metadata are checked before installation. Steam must close before files are replaced.
 
