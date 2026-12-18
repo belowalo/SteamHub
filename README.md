@@ -14,11 +14,11 @@ Steam must already be installed. The updater finds it in the registry, waits for
 
 Existing NSIS/portable installations are retained; the new desktop shortcut opens the updater-managed copy. Both use the same current-user SteamHub profile. The updater never imports another PC's profile or keychain. After this bootstrap update, SteamHub checks for signed app updates on launch and installs a pending update on exit or restart. A separate signed compatibility feed checks matching upstream Steam metadata every six hours and delivers it when Steam closes. Unknown builds still require matching upstream data; incompatible runtime changes require a new app release.
 
-## Latest release — 0.1.7
+## Latest release - 0.1.8
 
-Includes a UI overhaul and smaller improvements. Adds an independent signed runtime/DLL update channel with verified packages, Steam-closed installation, recovery and rollback. Also includes launch-process evidence, build-change guards, fix undo previews and Lua import auditing. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.7).
+Automatically discovers runtime fixes and exact-build Steam metadata, validates them against Valve's Steam files, and tests startup on a clean Windows worker. Passing fixes are signed and published automatically. A per-user maintenance worker checks for updates even when the SteamHub window is closed, installs while Steam is closed, and monitors startup for rollback. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.8).
 
-Future reviewed runtime packages can be published independently of the app. They still require a matching upstream build and maintainer review; new runtime interfaces can require an app update. Runtime licenses and corresponding upstream sources are retained under compatibility/runtime-sources.
+Compatible upstream code and matching metadata must exist. Unknown interfaces and failed tests remain pending. Startup tests cover loading Steam and the runtime, including the login window; game downloads and gameplay are separate.
 
 ## Options
 
