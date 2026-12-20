@@ -1,7 +1,7 @@
-SteamHub 0.1.8 automates runtime repair from discovery through installation.
+SteamHub 0.1.9 refreshes the desktop window and app branding.
 
-The hourly pipeline discovers stable upstream loader/runtime releases and exact-build Steam metadata, downloads checksum-verified official Steam files, validates hook signatures and IPC methods, and tests startup with the candidate on a disposable Windows worker. Only passing candidates are signed and published, together with their sources and test evidence.
+Replaces the native black title bar with transparent window controls integrated into the app. The window remains draggable and supports minimize, maximize, restore and close.
 
-A per-user maintenance worker checks for tested runtime packages even when the app window is closed. It starts at Windows sign-in, detects Steam build changes, downloads matching signed packages and installs when Steam exits. A fatal Steam startup dialog can be closed automatically after a validated repair is ready. Startup failures after replacement trigger rollback and hold the failed release. Custom files and Lua configuration are preserved.
+Keeps the same home banner composition at every window size and uses a matching glass-style gamepad icon in the sidebar and Windows taskbar.
 
-Includes support for Steam's chained IPC function layout, the corrected DWM loader, missing-loader recovery and adoption of identical previously installed repairs. Compatible upstream code and matching metadata must exist before a repair can pass. Gameplay and multiplayer compatibility remain game-specific.
+Includes the automatic runtime maintenance introduced in 0.1.8. Existing profiles, provider keys and Lua/configuration files are preserved.
