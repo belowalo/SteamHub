@@ -14,9 +14,9 @@ Steam must already be installed. The updater finds it in the registry, waits for
 
 Existing NSIS/portable installations are retained; the new desktop shortcut opens the updater-managed copy. Both use the same current-user SteamHub profile. The updater never imports another PC's profile or keychain. After this bootstrap update, SteamHub checks for signed app updates on launch and installs a pending update on exit or restart. A separate signed compatibility feed checks matching upstream Steam metadata every six hours and delivers it when Steam closes. Unknown builds still require matching upstream data; incompatible runtime changes require a new app release.
 
-## Latest release - 0.1.9
+## Latest release - 0.1.10
 
-Integrated transparent window controls replace the native black title bar. The home banner keeps the same composition at every window size, and the sidebar and Windows taskbar share the refreshed glass-style gamepad icon. Automatic runtime maintenance from 0.1.8 is included. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.9).
+SteamHub 0.1.10 adds a sharper full-app background, Steam restart control and taskbar icon repair. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.10).
 
 Compatible upstream code and matching metadata must exist. Unknown interfaces and failed tests remain pending. Startup tests cover loading Steam and the runtime, including the login window; game downloads and gameplay are separate.
 

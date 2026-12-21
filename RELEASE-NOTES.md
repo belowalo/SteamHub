@@ -1,7 +1,9 @@
-SteamHub 0.1.9 refreshes the desktop window and app branding.
+SteamHub 0.1.10 adds a sharper full-app background, Steam restart control and taskbar icon repair.
 
-Replaces the native black title bar with transparent window controls integrated into the app. The window remains draggable and supports minimize, maximize, restore and close.
+The bubble artwork was upscaled 4x to 3228 x 868 and now continues behind the sidebar and every page. It stays fixed and preserves its proportions when the window changes size.
 
-Keeps the same home banner composition at every window size and uses a matching glass-style gamepad icon in the sidebar and Windows taskbar.
+After adding a game, use Restart Steam to load the new library entry. SteamHub checks for running games, requests a normal Steam shutdown, waits for exit and starts Steam again. It never force-closes Steam or games.
 
-Includes the automatic runtime maintenance introduced in 0.1.8. Existing profiles, provider keys and Lua/configuration files are preserved.
+Windows now receives both the small window icon and the large taskbar icon explicitly at startup.
+
+Maintainers can publish future builds with scripts/Release-SteamHub.ps1, including signing, all installer/ZIP packaging, draft uploads, hash verification and publication. The user-facing PowerShell installer command remains unchanged.
