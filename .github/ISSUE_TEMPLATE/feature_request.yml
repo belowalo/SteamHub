@@ -1,0 +1,23 @@
+name: Feature request
+description: Suggest a focused improvement to SteamHub.
+title: "[Feature]: "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem should this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired behavior
+      description: Explain what you want to do and how the app should respond.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives or relevant context
+      description: Optional. Do not include private account data or API keys.

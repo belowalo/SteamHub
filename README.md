@@ -49,3 +49,8 @@ python scripts/package-update.py
 Build in the private source repository. Publish the installer script, update ZIP, production ZIP, NSIS installer, signed update manifest and checksums here as a stable GitHub release with a matching `v<version>` tag. Publish all assets in a draft first, then make it latest. Never upload app-data folders, credential exports, logs or personal Lua files. This public repository contains installation files, release downloads and signed compatibility data. Application builds and compatibility automation run in a private repository. Dependency notices and corresponding dependency source remain available in release archives. New application source remains private; older public source archives and history are retained.
 
 App updates and compatibility metadata use a pinned Minisign public key. Windows executables are not Authenticode signed. Checksums establish download integrity relative to the GitHub publisher; they are not an independent malware audit. OpenSteamTool's GPL license and corresponding source are included with the application. New Steam releases may require different metadata or runtime code.
+
+
+## Community and security
+
+See the [security policy](https://github.com/belowalo/SteamHub/security/policy), [contribution guide](https://github.com/belowalo/SteamHub/blob/main/CONTRIBUTING.md), [code of conduct](https://github.com/belowalo/SteamHub/blob/main/CODE_OF_CONDUCT.md) and [support guidance](https://github.com/belowalo/SteamHub/blob/main/SUPPORT.md). Report vulnerabilities privately using the Security tab.

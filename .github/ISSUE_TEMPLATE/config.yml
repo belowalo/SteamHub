@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security vulnerability privately
+    url: https://github.com/belowalo/SteamHub/security/advisories/new
+    about: Do not put vulnerabilities or credentials in public issues.
+  - name: Installation and update instructions
+    url: https://github.com/belowalo/SteamHub#readme
+    about: Check the current installation instructions before reporting an installer issue.
