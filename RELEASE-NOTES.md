@@ -1,9 +1,7 @@
-SteamHub 0.1.10 adds a sharper full-app background, Steam restart control and taskbar icon repair.
+SteamHub 0.1.11 updates vulnerable dependencies and hardens the release process.
 
-The bubble artwork was upscaled 4x to 3228 x 868 and now continues behind the sidebar and every page. It stays fixed and preserves its proportions when the window changes size.
+Updates ZIP archive handling to 9.10.0, SQLite through rusqlite 0.41.1/libsqlite3-sys 0.39.1, and patched JSON, cookie and URL libraries. ZIP filename validation errors now stop imports, and database file sizes use checked conversions. Existing profiles and stored data formats are retained.
 
-After adding a game, use Restart Steam to load the new library entry. SteamHub checks for running games, requests a normal Steam shutdown, waits for exit and starts Steam again. It never force-closes Steam or games.
+Updates Vite, Vitest, jsdom and affected npm transitive dependencies. npm and both Rust dependency audits report zero vulnerabilities. A GTK warning remains visible for the unsupported Linux backend; GTK is not included in the Windows x64 dependency graph.
 
-Windows now receives both the small window icon and the large taskbar icon explicitly at startup.
-
-Maintainers can publish future builds with scripts/Release-SteamHub.ps1, including signing, all installer/ZIP packaging, draft uploads, hash verification and publication. The user-facing PowerShell installer command remains unchanged.
+Release builds now install exact locked npm dependencies without install hooks, audit them, refresh license notices, and keep signing credentials out of installation/test process environments. Native tests run sequentially to respect the runtime installer lock.
