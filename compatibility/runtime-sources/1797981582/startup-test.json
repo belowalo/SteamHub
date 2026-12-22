@@ -1,0 +1,42 @@
+{
+  "clientSha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
+  "uiSha256": "8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145",
+  "stableSeconds": 20,
+  "steamUiPainted": true,
+  "files": [
+    {
+      "sha256": "2c4af2d6a6af79ca57415140991194c84c39167b6456ba6e55aeaaa79529ee96",
+      "name": "core.source.zip"
+    },
+    {
+      "sha256": "ec2667397b85d4215a2be45a5b0709501879fcc17f6b9c2e527c6bd7c3fab8ba",
+      "name": "dwmapi.dll"
+    },
+    {
+      "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986",
+      "name": "LICENSE.txt"
+    },
+    {
+      "sha256": "29e5dab448959a87f6e53fb751d423f006d1d6d432cb966f63c878113bc70070",
+      "name": "loader.source.zip"
+    },
+    {
+      "sha256": "40f4ab0719afe3ba6ac50329612387e7c9ffe158e0a1c09733b2b5530e44eff9",
+      "name": "metadata.json"
+    },
+    {
+      "sha256": "68269030c5d0375e56b7a651055e47413f9c11f3965e2e36dda54d1abcfc616f",
+      "name": "OpenSteamTool.dll"
+    },
+    {
+      "sha256": "5eae1d0b567855cab17a8e63914c2249b47b62f627671b31018897d62a9d84f9",
+      "name": "provenance.json"
+    },
+    {
+      "sha256": "d9ee34197f55df793f28cc3adeabf00d2b4844af164687aa6fff69398e5c9f2d",
+      "name": "xinput1_4.dll"
+    }
+  ],
+  "passed": true,
+  "runtimeLoaded": true
+}

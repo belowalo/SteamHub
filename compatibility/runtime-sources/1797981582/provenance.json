@@ -1,0 +1,18 @@
+{
+  "identity": "00cde26d3e92660db1123d9512734586956a92078cedb56de36ea56635c123c3",
+  "clientSha256": "86733271337f4da121be79dbf1112373ffe1dc96484e4f5d8882f4bdafe0a8b1",
+  "uiSha256": "8f56c8bc2de00ebc5768a3eedc3220a762f80a492d27a485f58e1379fb3c9145",
+  "metadataCommit": "b42f341c7f9dbb2ed341bec9d605679a65382044",
+  "core": {
+    "repository": "moxuna/OpenSteamTool",
+    "tag": "v1.4.8-fix",
+    "commit": "11663a55695a0677c78e1b94a5f734135ce4955a",
+    "archiveSha256": "474e48f4e6e7c47b02ef094eddbfd0d840e85d76aef40f1d93cfaee3af2fe437"
+  },
+  "loader": {
+    "repository": "madoiscool/BetterSteamTools",
+    "tag": "v1.1.1",
+    "commit": "67e90424fef164a6b7ddfe4636f2cf47c85ce39a",
+    "archiveSha256": "e18024239b0c8266cd7b1febaf7b4d85c2e0af2b0f39e0361b914ad11b798ca2"
+  }
+}
