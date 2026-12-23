@@ -14,9 +14,9 @@ Steam must already be installed. The updater finds it in the registry, waits for
 
 Existing NSIS/portable installations are retained; the new desktop shortcut opens the updater-managed copy. Both use the same current-user SteamHub profile. The updater never imports another PC's profile or keychain. After this bootstrap update, SteamHub checks for signed app updates on launch and installs a pending update on exit or restart. A separate signed compatibility feed checks matching upstream Steam metadata every six hours and delivers it when Steam closes. Unknown builds still require matching upstream data; incompatible runtime changes require a new app release.
 
-## Latest release - 0.1.11
+## Latest release - 0.1.12
 
-SteamHub 0.1.11 updates vulnerable dependencies and hardens the release process. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.11).
+SteamHub 0.1.12 adds a clear compatibility update notification. [Release notes](https://github.com/belowalo/SteamHub/releases/tag/v0.1.12).
 
 Compatible upstream code and matching metadata must exist. Unknown interfaces and failed tests remain pending. Startup tests cover loading Steam and the runtime, including the login window; game downloads and gameplay are separate.
 
